@@ -1,0 +1,144 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Soft Bunny Plushie",
+    "price": 24.99,
+    "category": "Plush Toys",
+    "images": [
+      "/images/products/product_001.jpg",
+      "/images/products/product_002.jpg",
+      "/images/products/product_003.jpg"
+    ],
+    "description": "Adorable handmade soft bunny plushie crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_2",
+    "name": "Chubby Bear Keychain",
+    "price": 14.99,
+    "category": "Keychains",
+    "images": [
+      "/images/products/product_004.jpg",
+      "/images/products/product_005.jpg",
+      "/images/products/product_006.jpg"
+    ],
+    "description": "Adorable handmade chubby bear keychain crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_3",
+    "name": "Pastel Frog Amigurumi",
+    "price": 14.99,
+    "category": "Plush Toys",
+    "images": [
+      "/images/products/product_007.jpg",
+      "/images/products/product_008.jpg",
+      "/images/products/product_009.jpg"
+    ],
+    "description": "Adorable handmade pastel frog amigurumi crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_4",
+    "name": "Mini Octopus Toy",
+    "price": 24.99,
+    "category": "Plush Toys",
+    "images": [
+      "/images/products/product_010.jpg",
+      "/images/products/product_011.jpg",
+      "/images/products/product_012.jpg"
+    ],
+    "description": "Adorable handmade mini octopus toy crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_5",
+    "name": "Cozy Cat Plush",
+    "price": 24.99,
+    "category": "Plush Toys",
+    "images": [
+      "/images/products/product_013.jpg",
+      "/images/products/product_014.jpg",
+      "/images/products/product_015.jpg"
+    ],
+    "description": "Adorable handmade cozy cat plush crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_6",
+    "name": "Baby Turtle Keychain",
+    "price": 14.99,
+    "category": "Keychains",
+    "images": [
+      "/images/products/product_016.jpg",
+      "/images/products/product_017.jpg",
+      "/images/products/product_018.jpg"
+    ],
+    "description": "Adorable handmade baby turtle keychain crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_7",
+    "name": "Sleepy Moon Decor",
+    "price": 14.99,
+    "category": "Plush Toys",
+    "images": [
+      "/images/products/product_019.jpg",
+      "/images/products/product_020.jpg",
+      "/images/products/product_021.jpg"
+    ],
+    "description": "Adorable handmade sleepy moon decor crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  },
+  {
+    "id": "prod_8",
+    "name": "Fluffy Sheep Toy",
+    "price": 24.99,
+    "category": "Plush Toys",
+    "images": [
+      "/images/products/product_022.jpg",
+      "/images/products/product_023.jpg",
+      "/images/products/product_024.jpg",
+      "/images/products/product_025.jpg",
+      "/images/products/product_026.jpg",
+      "/images/products/product_027.jpg",
+      "/images/products/product_028.jpg",
+      "/images/products/product_029.jpg",
+      "/images/products/product_030.jpg"
+    ],
+    "description": "Adorable handmade fluffy sheep toy crafted with premium soft yarn. Perfect for gifting or keeping for yourself! Every stitch is made with love.",
+    "care_instructions": "Hand wash gently with mild soap and warm water. Air dry. Do not machine wash.",
+    "material": "100% Premium Milk Cotton Yarn",
+    "size": "Approx. 4-6 inches tall depending on the product.",
+    "in_stock": true,
+    "reviews": 5.0
+  }
+]

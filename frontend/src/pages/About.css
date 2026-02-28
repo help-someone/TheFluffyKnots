@@ -1,0 +1,102 @@
+.about-page {
+    padding-top: 130px;
+}
+
+.about-header {
+    background: var(--bg-gradient);
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.about-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent-soft-brown);
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+}
+
+@media (min-width: 900px) {
+    .about-content {
+        flex-direction: row;
+        gap: 80px;
+    }
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--accent-deep-pink);
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.about-gallery {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.collage {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 1;
+}
+
+.collage-img {
+    position: absolute;
+    border-radius: var(--radius-md);
+    box-shadow: 0 15px 30px rgba(109, 76, 65, 0.15);
+    transition: transform var(--transition-slow);
+    object-fit: cover;
+    border: 6px solid var(--white);
+}
+
+.collage-img:hover {
+    transform: scale(1.05) !important;
+    z-index: 10;
+}
+
+.img-1 {
+    width: 60%;
+    height: 60%;
+    top: 0;
+    left: 0;
+    transform: rotate(-5deg);
+    z-index: 2;
+}
+
+.img-2 {
+    width: 55%;
+    height: 55%;
+    top: 10%;
+    right: 0;
+    transform: rotate(10deg);
+    z-index: 1;
+}
+
+.img-3 {
+    width: 65%;
+    height: 65%;
+    bottom: 0;
+    left: 20%;
+    transform: rotate(-2deg);
+    z-index: 3;
+}
